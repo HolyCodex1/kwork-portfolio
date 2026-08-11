@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>СметаПро | Калькулятор ремонта</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#top" aria-label="СметаПро">
+        <span class="brand-mark">СП</span>
+        <span>СметаПро</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="./portfolio.html">Портфолио</a>
+        <a href="./kitchen.html">Кухни</a>
+        <a href="./cleaning.html">Клининг</a>
+        <a href="./dashboard.html">CRM</a>
+        <a href="#calculator">Расчет</a>
+        <a href="#cases">Кейсы</a>
+        <a href="#leads">Заявки</a>
+      </nav>
+      <a class="icon-button" href="#calculator" aria-label="Перейти к расчету" title="Расчет">
+        <i data-lucide="calculator"></i>
+      </a>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-word" aria-hidden="true">СМЕТА</div>
+        <div class="hero-content">
+          <p class="eyebrow">Для ремонтных и строительных компаний</p>
+          <h1>Предварительный расчет ремонта на сайте</h1>
+          <p class="hero-copy">
+            Посетитель указывает площадь, тип объекта и дополнительные работы. Компания получает заявку с понятными исходными данными для звонка или выезда на замер.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#calculator">
+              <i data-lucide="calculator"></i>
+              Открыть расчет
+            </a>
+            <a class="secondary-action" href="#leads">
+              <i data-lucide="clipboard-list"></i>
+              Пример заявки
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="metrics repair-metrics" aria-label="Показатели продукта">
+        <div>
+          <strong>4 Шага</strong>
+          <span>Короткая форма без лишних вопросов</span>
+        </div>
+        <div>
+          <strong>м²</strong>
+          <span>Расчет по площади, классу ремонта и работам</span>
+        </div>
+        <div>
+          <strong>PDF</strong>
+          <span>Бриф можно скопировать или передать менеджеру</span>
+        </div>
+      </section>
+
+      <section class="value-band">
+        <div class="section-heading">
+          <p class="eyebrow">Состав модуля</p>
+          <h2>Что получает компания</h2>
+        </div>
+        <div class="value-flow" aria-label="Путь клиента">
+          <div>
+            <span>01</span>
+            <strong>Форма расчета</strong>
+            <p>Поля под объект, площадь, класс ремонта, сроки и дополнительные работы.</p>
+          </div>
+          <div>
+            <span>02</span>
+            <strong>Предварительная сумма</strong>
+            <p>Диапазон стоимости и примерный срок с пометкой, что итог уточняется после замера.</p>
+          </div>
+          <div>
+            <span>03</span>
+            <strong>Заявка для менеджера</strong>
+            <p>Контакт клиента и краткое описание проекта в одном сообщении.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="calculator-band" id="calculator">
+        <div class="section-heading">
+          <p class="eyebrow">Демо расчет</p>
+          <h2>Стоимость работ</h2>
+        </div>
+
+        <div class="workspace">
+          <form class="calculator" id="quoteForm">
+            <div class="field-grid">
+              <label class="field">
+                <span>Тип объекта</span>
+                <select id="propertyType">
+                  <option value="new">Новостройка</option>
+                  <option value="secondary">Вторичное жилье</option>
+                  <option value="house">Дом / коттедж</option>
+                </select>
+              </label>
+
+              <label class="field">
+                <span>Площадь, м²</span>
+                <input id="area" type="number" min="18" max="260" value="64" />
+              </label>
+
+              <label class="field">
+                <span>Класс ремонта</span>
+                <select id="repairType">
+                  <option value="refresh">Косметический</option>
+                  <option value="standard" selected>Капитальный</option>
+                  <option value="premium">Премиум под ключ</option>
+                </select>
+              </label>
+
+              <label class="field">
+                <span>Срок старта</span>
+                <select id="startDate">
+                  <option value="now">В ближайшие 2 недели</option>
+                  <option value="month">В течение месяца</option>
+                  <option value="later">Пока сравниваю варианты</option>
+                </select>
+              </label>
+            </div>
+
+            <fieldset class="option-set">
+              <legend>Дополнительные работы</legend>
+              <label><input type="checkbox" value="electric" checked /> Электрика</label>
+              <label><input type="checkbox" value="plumbing" checked /> Сантехника</label>
+              <label><input type="checkbox" value="design" /> Дизайн-проект</label>
+              <label><input type="checkbox" value="trash" /> Вывоз мусора</label>
+              <label><input type="checkbox" value="materials" /> Закупка материалов</label>
+              <label><input type="checkbox" value="supervision" /> Авторский надзор</label>
+            </fieldset>
+
+            <div class="contact-row">
+              <label class="field">
+                <span>Имя</span>
+                <input id="clientName" type="text" placeholder="Анна" />
+              </label>
+              <label class="field">
+                <span>Телефон</span>
+                <input id="clientPhone" type="tel" placeholder="+7 900 000-00-00" />
+              </label>
+            </div>
+
+            <button class="submit-button" type="submit">
+              <i data-lucide="send"></i>
+              Отправить заявку на замер
+            </button>
+          </form>
+
+          <aside class="quote-panel" aria-live="polite">
+            <div class="quote-header">
+              <span>Итого ориентировочно</span>
+              <strong id="totalPrice">0 ₽</strong>
+            </div>
+            <div class="range-note" id="rangeNote">Финальная цена уточняется после замера</div>
+            <div class="quote-lines" id="quoteLines"></div>
+            <div class="timeline">
+              <span>Оценка срока</span>
+              <strong id="timeline">0 недель</strong>
+            </div>
+            <div class="owner-preview">
+              <span>Сообщение менеджеру</span>
+              <p id="managerBrief"></p>
+              <button class="copy-button" type="button" id="copyBrief">
+                <i data-lucide="copy"></i>
+                Скопировать бриф
+              </button>
+            </div>
+            <div class="lead-quality" id="leadQuality">
+              <i data-lucide="badge-check"></i>
+              Заявка будет оценена после расчета
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="pricing-demo">
+        <div class="section-heading">
+          <p class="eyebrow">Настройка под клиента</p>
+          <h2>Базовые ставки для расчета</h2>
+        </div>
+        <div class="price-editor" aria-label="Демо настройки цен">
+          <label>
+            <span>Косметический, ₽/м²</span>
+            <input type="number" id="rateRefresh" value="8500" min="1000" step="500" />
+          </label>
+          <label>
+            <span>Капитальный, ₽/м²</span>
+            <input type="number" id="rateStandard" value="16500" min="1000" step="500" />
+          </label>
+          <label>
+            <span>Премиум, ₽/м²</span>
+            <input type="number" id="ratePremium" value="28500" min="1000" step="500" />
+          </label>
+        </div>
+      </section>
+
+      <section class="cases" id="cases">
+        <div class="section-heading">
+          <p class="eyebrow">Практическая польза</p>
+          <h2>Зачем это ставят на сайт</h2>
+        </div>
+        <div class="case-grid">
+          <article>
+            <i data-lucide="mouse-pointer-click"></i>
+            <h3>Меньше пустых звонков</h3>
+            <p>Клиент заранее видит порядок цены и оставляет больше информации о задаче.</p>
+          </article>
+          <article>
+            <i data-lucide="clipboard-list"></i>
+            <h3>Быстрее первый контакт</h3>
+            <p>Менеджер сразу понимает площадь, тип ремонта и выбранные работы.</p>
+          </article>
+          <article>
+            <i data-lucide="chart-no-axes-combined"></i>
+            <h3>Проще считать рекламу</h3>
+            <p>Заявки можно передавать в CRM, таблицу, Telegram или email.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="leads" id="leads">
+        <div class="section-heading">
+          <p class="eyebrow">Журнал заявок</p>
+          <h2>Пример данных для отдела продаж</h2>
+        </div>
+        <div class="lead-table-wrap">
+          <table class="lead-table">
+            <thead>
+              <tr>
+                <th>Клиент</th>
+                <th>Проект</th>
+                <th>Бюджет</th>
+                <th>Статус</th>
+              </tr>
+            </thead>
+            <tbody id="leadRows"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status">Заявка добавлена в демо CRM</div>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
