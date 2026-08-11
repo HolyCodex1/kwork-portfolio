@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#171412"/>
+  <rect x="92" y="70" width="1016" height="535" fill="#211b16" stroke="#5c4a3d"/>
+  <text x="150" y="150" fill="#d98b72" font-family="Arial, sans-serif" font-size="27" font-weight="800">КАЛЬКУЛЯТОР СТОИМОСТИ ДЛЯ САЙТА</text>
+  <text x="150" y="246" fill="#fff4df" font-family="Georgia, serif" font-size="54" font-weight="700">Клиент считает</text>
+  <text x="150" y="314" fill="#fff4df" font-family="Georgia, serif" font-size="54" font-weight="700">цену и оставляет</text>
+  <text x="150" y="382" fill="#fff4df" font-family="Georgia, serif" font-size="54" font-weight="700">заявку</text>
+  <text x="150" y="448" fill="#c7b9a3" font-family="Arial, sans-serif" font-size="27" font-weight="700">Ремонт • кухни • клининг • окна • мебель</text>
+  <rect x="150" y="494" width="220" height="54" fill="#a1482f"/>
+  <text x="178" y="530" fill="#ffffff" font-family="Arial, sans-serif" font-size="24" font-weight="800">От 3 000 ₽</text>
+  <rect x="818" y="128" width="238" height="386" fill="#101417" stroke="#3e4b53"/>
+  <rect x="850" y="166" width="174" height="25" fill="#fff4df" opacity="0.85"/>
+  <rect x="850" y="236" width="136" height="34" fill="#2f6b8f"/>
+  <rect x="850" y="300" width="174" height="28" fill="#fff4df" opacity="0.45"/>
+  <rect x="850" y="360" width="118" height="28" fill="#fff4df" opacity="0.35"/>
+  <rect x="850" y="436" width="174" height="42" fill="#a1482f"/>
+</svg>

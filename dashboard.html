@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ЗаявкиПро | Мини-CRM для заявок</title>
+    <link rel="stylesheet" href="./dashboard.css" />
+  </head>
+  <body>
+    <aside class="sidebar">
+      <a class="dash-brand" href="./portfolio.html" aria-label="Портфолио">
+        <span>ЗП</span>
+        <strong>ЗаявкиПро</strong>
+      </a>
+      <nav class="dash-nav" aria-label="Навигация">
+        <a class="active" href="#overview"><i data-lucide="layout-dashboard"></i> Обзор</a>
+        <a href="#leads"><i data-lucide="inbox"></i> Заявки</a>
+        <a href="./portfolio.html"><i data-lucide="briefcase-business"></i> Портфолио</a>
+      </nav>
+    </aside>
+
+    <main class="dashboard">
+      <header class="dash-header">
+        <div>
+          <p>Мини-CRM для малого бизнеса</p>
+          <h1>Заявки и продажи</h1>
+        </div>
+        <button class="dash-button" type="button" id="addLead">
+          <i data-lucide="plus"></i>
+          Новая заявка
+        </button>
+      </header>
+
+      <section class="stats" id="overview" aria-label="Показатели">
+        <article>
+          <span>Новые заявки</span>
+          <strong id="newCount">0</strong>
+          <p>Нужно обработать сегодня</p>
+        </article>
+        <article>
+          <span>В работе</span>
+          <strong id="activeCount">0</strong>
+          <p>Ждут звонка или замера</p>
+        </article>
+        <article>
+          <span>Потенциальная выручка</span>
+          <strong id="totalValue">0 ₽</strong>
+          <p>По всем активным заявкам</p>
+        </article>
+        <article>
+          <span>Конверсия</span>
+          <strong id="conversion">0%</strong>
+          <p>Демо-показатель по статусам</p>
+        </article>
+      </section>
+
+      <section class="board">
+        <div class="panel leads-panel" id="leads">
+          <div class="panel-header">
+            <div>
+              <p>Журнал заявок</p>
+              <h2>Клиенты</h2>
+            </div>
+            <div class="filters" aria-label="Фильтр заявок">
+              <button class="filter active" type="button" data-filter="all">Все</button>
+              <button class="filter" type="button" data-filter="Новая">Новые</button>
+              <button class="filter" type="button" data-filter="В работе">В работе</button>
+              <button class="filter" type="button" data-filter="Сделка">Сделки</button>
+            </div>
+          </div>
+          <div class="lead-list" id="leadList"></div>
+        </div>
+
+        <aside class="panel details-panel" aria-live="polite">
+          <div class="panel-header">
+            <div>
+              <p>Карточка клиента</p>
+              <h2 id="detailName">Выберите заявку</h2>
+            </div>
+          </div>
+          <div class="client-card" id="clientCard"></div>
+        </aside>
+      </section>
+    </main>
+
+    <div class="toast" id="toast">Демо-заявка добавлена</div>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="./dashboard.js"></script>
+  </body>
+</html>

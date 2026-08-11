@@ -1,0 +1,259 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>КухняПро | Расчет кухни на заказ</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./kitchen.css" />
+  </head>
+  <body class="kitchen-page">
+    <header class="topbar">
+      <a class="brand" href="./kitchen.html" aria-label="КухняПро">
+        <span class="brand-mark">КП</span>
+        <span>КухняПро</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="./portfolio.html">Портфолио</a>
+        <a href="./index.html">Ремонт</a>
+        <a href="./cleaning.html">Клининг</a>
+        <a href="./dashboard.html">CRM</a>
+        <a href="#calculator">Расчет</a>
+        <a href="#orders">Заявки</a>
+      </nav>
+      <a class="icon-button" href="#calculator" aria-label="Перейти к расчету" title="Расчет">
+        <i data-lucide="ruler"></i>
+      </a>
+    </header>
+
+    <main id="top">
+      <section class="hero kitchen-hero">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-word" aria-hidden="true">КУХНИ</div>
+        <div class="hero-content">
+          <p class="eyebrow">Для мебельных студий и производителей кухонь</p>
+          <h1>Предварительный расчет кухни на заказ</h1>
+          <p class="hero-copy">
+            Клиент выбирает форму, размеры, фасады и комплектацию. Студия получает заявку с параметрами кухни и ориентиром по бюджету.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#calculator">
+              <i data-lucide="ruler"></i>
+              Открыть расчет
+            </a>
+            <a class="secondary-action" href="#orders">
+              <i data-lucide="clipboard-list"></i>
+              Пример заявки
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="metrics kitchen-metrics" aria-label="Показатели продукта">
+        <div>
+          <strong>5 Шагов</strong>
+          <span>Размер, форма, фасады, столешница и комплектующие</span>
+        </div>
+        <div>
+          <strong>Метры</strong>
+          <span>Расчет по длине кухни вдоль стены и выбранным материалам</span>
+        </div>
+        <div>
+          <strong>Замер</strong>
+          <span>Заявка сразу ведет к консультации или выезду мастера</span>
+        </div>
+      </section>
+
+      <section class="value-band">
+        <div class="section-heading">
+          <p class="eyebrow">Состав модуля</p>
+          <h2>Что получает мебельная студия</h2>
+        </div>
+        <div class="value-flow" aria-label="Состав модуля">
+          <div>
+            <span>01</span>
+            <strong>Расчет по конфигурации</strong>
+            <p>Прямая, угловая или П-образная кухня с учетом длины и высоты шкафов.</p>
+          </div>
+          <div>
+            <span>02</span>
+            <strong>Материалы и фурнитура</strong>
+            <p>Отдельные коэффициенты для фасадов, столешницы, доводчиков и встроенной техники.</p>
+          </div>
+          <div>
+            <span>03</span>
+            <strong>Заявка на замер</strong>
+            <p>Клиент оставляет контакт, а менеджер видит состав заказа до звонка.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="calculator-band" id="calculator">
+        <div class="section-heading">
+          <p class="eyebrow">Демо расчет</p>
+          <h2>Стоимость кухни</h2>
+        </div>
+
+        <div class="workspace">
+          <form class="calculator" id="kitchenForm">
+            <div class="field-grid">
+              <label class="field">
+                <span>Форма кухни</span>
+                <select id="layout">
+                  <option value="straight">Прямая</option>
+                  <option value="corner" selected>Угловая</option>
+                  <option value="uShape">П-образная</option>
+                </select>
+              </label>
+
+              <label class="field">
+                <span>Длина кухни, м</span>
+                <input id="length" type="number" min="1.6" max="9" step="0.1" value="4.2" />
+              </label>
+
+              <label class="field">
+                <span>Фасады</span>
+                <select id="facade">
+                  <option value="laminate">ЛДСП / пластик</option>
+                  <option value="painted" selected>Крашеный МДФ</option>
+                  <option value="veneer">Шпон / массив</option>
+                </select>
+              </label>
+
+              <label class="field">
+                <span>Столешница</span>
+                <select id="countertop">
+                  <option value="chipboard">Влагостойкая ЛДСП</option>
+                  <option value="compact" selected>Компакт-плита</option>
+                  <option value="stone">Искусственный камень</option>
+                </select>
+              </label>
+            </div>
+
+            <fieldset class="option-set">
+              <legend>Комплектация</legend>
+              <label><input type="checkbox" value="softClose" checked /> Доводчики</label>
+              <label><input type="checkbox" value="drawers" checked /> Выдвижные ящики</label>
+              <label><input type="checkbox" value="lighting" /> Подсветка</label>
+              <label><input type="checkbox" value="appliances" /> Встроенная техника</label>
+              <label><input type="checkbox" value="delivery" checked /> Доставка</label>
+              <label><input type="checkbox" value="install" checked /> Монтаж</label>
+            </fieldset>
+
+            <div class="contact-row">
+              <label class="field">
+                <span>Имя</span>
+                <input id="clientName" type="text" placeholder="Марина" />
+              </label>
+              <label class="field">
+                <span>Телефон</span>
+                <input id="clientPhone" type="tel" placeholder="+7 900 000-00-00" />
+              </label>
+            </div>
+
+            <button class="submit-button" type="submit">
+              <i data-lucide="send"></i>
+              Записаться на замер
+            </button>
+          </form>
+
+          <aside class="quote-panel" aria-live="polite">
+            <div class="quote-header">
+              <span>Итого ориентировочно</span>
+              <strong id="totalPrice">0 ₽</strong>
+            </div>
+            <div class="range-note" id="rangeNote">Финальная цена уточняется после замера</div>
+            <div class="quote-lines" id="quoteLines"></div>
+            <div class="timeline">
+              <span>Изготовление</span>
+              <strong id="timeline">0 недель</strong>
+            </div>
+            <div class="owner-preview">
+              <span>Сообщение менеджеру</span>
+              <p id="managerBrief"></p>
+              <button class="copy-button" type="button" id="copyBrief">
+                <i data-lucide="copy"></i>
+                Скопировать бриф
+              </button>
+            </div>
+            <div class="lead-quality" id="leadQuality">
+              <i data-lucide="badge-check"></i>
+              Заявка будет оценена после расчета
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="pricing-demo">
+        <div class="section-heading">
+          <p class="eyebrow">Настройка под клиента</p>
+          <h2>Базовые ставки за метр кухни</h2>
+        </div>
+        <div class="price-editor" aria-label="Демо настройки цен">
+          <label>
+            <span>ЛДСП / пластик, ₽/м кухни</span>
+            <input type="number" id="rateLaminate" value="52000" min="10000" step="1000" />
+          </label>
+          <label>
+            <span>Крашеный МДФ, ₽/м кухни</span>
+            <input type="number" id="ratePainted" value="76000" min="10000" step="1000" />
+          </label>
+          <label>
+            <span>Шпон / массив, ₽/м кухни</span>
+            <input type="number" id="rateVeneer" value="118000" min="10000" step="1000" />
+          </label>
+        </div>
+      </section>
+
+      <section class="cases">
+        <div class="section-heading">
+          <p class="eyebrow">Практическая польза</p>
+          <h2>Зачем это ставят на сайт</h2>
+        </div>
+        <div class="case-grid">
+          <article>
+            <i data-lucide="ruler"></i>
+            <h3>Понятный замер</h3>
+            <p>Клиент приходит к консультации с примерными размерами и ожиданиями по материалам.</p>
+          </article>
+          <article>
+            <i data-lucide="russian-ruble"></i>
+            <h3>Ориентир по бюджету</h3>
+            <p>Студия заранее показывает порядок цены и снижает количество нецелевых обращений.</p>
+          </article>
+          <article>
+            <i data-lucide="layout-dashboard"></i>
+            <h3>Учет заявок</h3>
+            <p>Данные можно передавать в CRM, таблицу, Telegram или email менеджера.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="leads" id="orders">
+        <div class="section-heading">
+          <p class="eyebrow">Журнал заявок</p>
+          <h2>Пример данных для мебельной студии</h2>
+        </div>
+        <div class="lead-table-wrap">
+          <table class="lead-table">
+            <thead>
+              <tr>
+                <th>Клиент</th>
+                <th>Кухня</th>
+                <th>Бюджет</th>
+                <th>Статус</th>
+              </tr>
+            </thead>
+            <tbody id="leadRows"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status">Заявка добавлена в журнал</div>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="./kitchen.js"></script>
+  </body>
+</html>

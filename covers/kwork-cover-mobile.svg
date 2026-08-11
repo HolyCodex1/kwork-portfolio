@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#1e1b18"/>
+  <text x="78" y="122" fill="#d98b72" font-family="Arial, sans-serif" font-size="30" font-weight="800">АДАПТИВНО ПОД ТЕЛЕФОН</text>
+  <text x="78" y="252" fill="#fff4df" font-family="Georgia, serif" font-size="86" font-weight="700">Калькулятор</text>
+  <text x="78" y="346" fill="#fff4df" font-family="Georgia, serif" font-size="86" font-weight="700">работает на всех</text>
+  <text x="78" y="440" fill="#fff4df" font-family="Georgia, serif" font-size="86" font-weight="700">экранах</text>
+  <rect x="790" y="74" width="250" height="530" rx="34" fill="#0f1418" stroke="#59636c" stroke-width="4"/>
+  <rect x="816" y="122" width="198" height="430" fill="#f7f3ed"/>
+  <rect x="842" y="152" width="146" height="22" fill="#a1482f"/>
+  <rect x="842" y="210" width="146" height="44" fill="#171412"/>
+  <rect x="842" y="284" width="146" height="36" fill="#d7dde4"/>
+  <rect x="842" y="342" width="146" height="36" fill="#d7dde4"/>
+  <rect x="842" y="424" width="146" height="54" fill="#2f6b8f"/>
+</svg>

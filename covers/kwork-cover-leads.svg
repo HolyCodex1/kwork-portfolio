@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675">
+  <rect width="1200" height="675" fill="#101417"/>
+  <text x="78" y="122" fill="#8bc3df" font-family="Arial, sans-serif" font-size="30" font-weight="800">ЗАЯВКИ В TELEGRAM ИЛИ EMAIL</text>
+  <text x="78" y="250" fill="#fff4df" font-family="Georgia, serif" font-size="82" font-weight="700">Не просто форма,</text>
+  <text x="78" y="342" fill="#fff4df" font-family="Georgia, serif" font-size="82" font-weight="700">а готовый бриф</text>
+  <text x="80" y="430" fill="#b8c0c6" font-family="Arial, sans-serif" font-size="34" font-weight="700">Контакты, параметры заказа, бюджет и комментарий</text>
+  <rect x="760" y="96" width="330" height="470" fill="#172129" stroke="#3e5261"/>
+  <circle cx="810" cy="154" r="28" fill="#2f6b8f"/>
+  <rect x="856" y="134" width="170" height="20" fill="#fff4df" opacity="0.85"/>
+  <rect x="856" y="166" width="130" height="16" fill="#fff4df" opacity="0.45"/>
+  <rect x="800" y="230" width="245" height="72" fill="#eef2f5"/>
+  <rect x="800" y="324" width="210" height="72" fill="#eef2f5"/>
+  <rect x="800" y="418" width="252" height="72" fill="#eef2f5"/>
+</svg>

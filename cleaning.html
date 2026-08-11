@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>КлинингПро | Расчет уборки</title>
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./cleaning.css" />
+  </head>
+  <body class="cleaning-page">
+    <header class="topbar">
+      <a class="brand" href="./cleaning.html" aria-label="КлинингПро">
+        <span class="brand-mark">КЛ</span>
+        <span>КлинингПро</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="./portfolio.html">Портфолио</a>
+        <a href="./index.html">Ремонт</a>
+        <a href="./kitchen.html">Кухни</a>
+        <a href="./dashboard.html">CRM</a>
+        <a href="#calculator">Расчет</a>
+        <a href="#orders">Заявки</a>
+      </nav>
+      <a class="icon-button" href="#calculator" aria-label="Перейти к расчету" title="Расчет">
+        <i data-lucide="sparkle"></i>
+      </a>
+    </header>
+
+    <main id="top">
+      <section class="hero cleaning-hero">
+        <div class="hero-media" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Для клининговых компаний и сервисов уборки</p>
+          <h1>Предварительный расчет уборки на сайте</h1>
+          <p class="hero-copy">
+            Клиент выбирает тип уборки, площадь, комнаты и дополнительные услуги. Компания получает заявку с адресом, датой и составом работ.
+          </p>
+          <div class="hero-actions">
+            <a class="primary-action" href="#calculator">
+              <i data-lucide="calculator"></i>
+              Открыть расчет
+            </a>
+            <a class="secondary-action" href="#orders">
+              <i data-lucide="clipboard-list"></i>
+              Пример заявки
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="metrics cleaning-metrics" aria-label="Показатели продукта">
+        <div>
+          <strong>3 Мин</strong>
+          <span>Клиент быстро выбирает параметры уборки</span>
+        </div>
+        <div>
+          <strong>м²</strong>
+          <span>Расчет по площади, типу уборки и дополнительным услугам</span>
+        </div>
+        <div>
+          <strong>Дата</strong>
+          <span>Заявка сразу содержит удобный день для выезда</span>
+        </div>
+      </section>
+
+      <section class="value-band">
+        <div class="section-heading">
+          <p class="eyebrow">Состав модуля</p>
+          <h2>Что получает клининговая компания</h2>
+        </div>
+        <div class="value-flow" aria-label="Состав модуля">
+          <div>
+            <span>01</span>
+            <strong>Форма заказа</strong>
+            <p>Тип уборки, площадь, количество комнат, санузлы и дополнительные работы.</p>
+          </div>
+          <div>
+            <span>02</span>
+            <strong>Расчет стоимости</strong>
+            <p>Цена обновляется сразу после выбора параметров и показывает понятный ориентир.</p>
+          </div>
+          <div>
+            <span>03</span>
+            <strong>Заявка для диспетчера</strong>
+            <p>Контакт клиента, дата, адрес и список работ в одном сообщении.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="calculator-band" id="calculator">
+        <div class="section-heading">
+          <p class="eyebrow">Демо расчет</p>
+          <h2>Стоимость уборки</h2>
+        </div>
+
+        <div class="workspace">
+          <form class="calculator" id="cleaningForm">
+            <div class="field-grid">
+              <label class="field">
+                <span>Тип уборки</span>
+                <select id="cleaningType">
+                  <option value="regular">Поддерживающая</option>
+                  <option value="general" selected>Генеральная</option>
+                  <option value="renovation">После ремонта</option>
+                </select>
+              </label>
+
+              <label class="field">
+                <span>Площадь, м²</span>
+                <input id="area" type="number" min="20" max="400" value="72" />
+              </label>
+
+              <label class="field">
+                <span>Комнат</span>
+                <select id="rooms">
+                  <option value="1">1 комната</option>
+                  <option value="2" selected>2 комнаты</option>
+                  <option value="3">3 комнаты</option>
+                  <option value="4">4+ комнаты</option>
+                </select>
+              </label>
+
+              <label class="field">
+                <span>Дата уборки</span>
+                <input id="cleaningDate" type="date" />
+              </label>
+            </div>
+
+            <fieldset class="option-set">
+              <legend>Дополнительные услуги</legend>
+              <label><input type="checkbox" value="windows" checked /> Окна</label>
+              <label><input type="checkbox" value="bathroom" checked /> Санузел</label>
+              <label><input type="checkbox" value="kitchen" /> Кухня</label>
+              <label><input type="checkbox" value="furniture" /> Мебель</label>
+              <label><input type="checkbox" value="balcony" /> Балкон</label>
+              <label><input type="checkbox" value="eco" /> Эко-средства</label>
+            </fieldset>
+
+            <div class="contact-row">
+              <label class="field">
+                <span>Имя</span>
+                <input id="clientName" type="text" placeholder="Екатерина" />
+              </label>
+              <label class="field">
+                <span>Телефон</span>
+                <input id="clientPhone" type="tel" placeholder="+7 900 000-00-00" />
+              </label>
+            </div>
+
+            <label class="field single-field">
+              <span>Адрес</span>
+              <input id="address" type="text" placeholder="Улица, дом, квартира" />
+            </label>
+
+            <button class="submit-button" type="submit">
+              <i data-lucide="send"></i>
+              Заказать уборку
+            </button>
+          </form>
+
+          <aside class="quote-panel" aria-live="polite">
+            <div class="quote-header">
+              <span>Итого ориентировочно</span>
+              <strong id="totalPrice">0 ₽</strong>
+            </div>
+            <div class="range-note" id="rangeNote">Финальная цена зависит от состояния объекта</div>
+            <div class="quote-lines" id="quoteLines"></div>
+            <div class="timeline">
+              <span>Время работ</span>
+              <strong id="timeline">0 часов</strong>
+            </div>
+            <div class="owner-preview">
+              <span>Сообщение диспетчеру</span>
+              <p id="managerBrief"></p>
+              <button class="copy-button" type="button" id="copyBrief">
+                <i data-lucide="copy"></i>
+                Скопировать заявку
+              </button>
+            </div>
+            <div class="lead-quality" id="leadQuality">
+              <i data-lucide="badge-check"></i>
+              Заявка будет оценена после расчета
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="pricing-demo">
+        <div class="section-heading">
+          <p class="eyebrow">Настройка под клиента</p>
+          <h2>Базовые ставки за м²</h2>
+        </div>
+        <div class="price-editor" aria-label="Демо настройки цен">
+          <label>
+            <span>Поддерживающая, ₽/м²</span>
+            <input type="number" id="rateRegular" value="90" min="20" step="10" />
+          </label>
+          <label>
+            <span>Генеральная, ₽/м²</span>
+            <input type="number" id="rateGeneral" value="170" min="20" step="10" />
+          </label>
+          <label>
+            <span>После ремонта, ₽/м²</span>
+            <input type="number" id="rateRenovation" value="240" min="20" step="10" />
+          </label>
+        </div>
+      </section>
+
+      <section class="cases">
+        <div class="section-heading">
+          <p class="eyebrow">Практическая польза</p>
+          <h2>Зачем это ставят на сайт</h2>
+        </div>
+        <div class="case-grid">
+          <article>
+            <i data-lucide="calendar-check"></i>
+            <h3>Заявка с датой</h3>
+            <p>Диспетчер сразу видит, когда клиенту удобно принять бригаду.</p>
+          </article>
+          <article>
+            <i data-lucide="list-checks"></i>
+            <h3>Понятный состав работ</h3>
+            <p>Компания заранее знает площадь, тип уборки и выбранные дополнительные услуги.</p>
+          </article>
+          <article>
+            <i data-lucide="phone-call"></i>
+            <h3>Быстрый звонок</h3>
+            <p>Менеджеру остается подтвердить детали, время и условия выезда.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="leads" id="orders">
+        <div class="section-heading">
+          <p class="eyebrow">Журнал заявок</p>
+          <h2>Пример данных для диспетчера</h2>
+        </div>
+        <div class="lead-table-wrap">
+          <table class="lead-table">
+            <thead>
+              <tr>
+                <th>Клиент</th>
+                <th>Уборка</th>
+                <th>Стоимость</th>
+                <th>Статус</th>
+              </tr>
+            </thead>
+            <tbody id="leadRows"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status">Заявка добавлена в журнал</div>
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+    <script src="./cleaning.js"></script>
+  </body>
+</html>

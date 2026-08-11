@@ -1,0 +1,33 @@
+.cleaning-page {
+  --brick: #2f6b8f;
+  --brick-dark: #1d4962;
+  --gold: #b88934;
+  --sand: #e4e7e2;
+}
+
+.cleaning-hero .hero-media {
+  background-image:
+    linear-gradient(90deg, rgba(10, 12, 13, 0.18), rgba(10, 12, 13, 0.02)),
+    url("https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=2200&q=82");
+  background-position: 62% center;
+}
+
+.cleaning-page .hero::after {
+  background:
+    linear-gradient(90deg, rgba(10, 12, 13, 0.94), rgba(10, 12, 13, 0.72) 42%, rgba(10, 12, 13, 0.2) 72%, rgba(10, 12, 13, 0.05)),
+    linear-gradient(0deg, rgba(10, 12, 13, 0.64), rgba(10, 12, 13, 0.06) 46%);
+}
+
+.cleaning-metrics::before {
+  background-image:
+    linear-gradient(90deg, rgba(30, 27, 24, 0.94), rgba(30, 27, 24, 0.8)),
+    url("https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=1800&q=80");
+}
+
+.cleaning-page .lead-quality {
+  background: #e2edf2;
+}
+
+.single-field {
+  margin-top: 16px;
+}
